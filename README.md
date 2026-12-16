@@ -15,7 +15,7 @@ I build bridges between non-technical communities, cultural spaces, and practica
 - **Civic & Neurodivergent Utilities (*Noema* / *LosWert* / *Grant-Radar*)** — Offline-first knowledge hubs, shame-free executive-function aids, and non-bureaucratic funding tools.
 - **How I Build:** AI-assisted rapid prototyping (`HTML/CSS/JS`, `Python`) combined with cognitive-accessibility UX and reverse-learning, being sure to evitate ethical doubts
 ### 📌Future
-- **[Open Community AI Suitcase](./open-community-ai-suitcase)** *(Mozilla Fellowship 2027–2028 Candidate)* — Borrowable air-gapped offline AI hardware from salvaged computers + a zero-cost Digital Community Suitcase for grassroots nonprofits.
+- **[Open Community AI Suitcase](./open-community-ai-suitcase)** *(applying: Mozilla Fellowship 2027–2028 Candidate)* — Borrowable air-gapped offline AI hardware from salvaged computers + a zero-cost Digital Community Suitcase for grassroots nonprofits.
 - **Web-MIDI & Collaborative Audio Tools (*OrbaForge* / *Freilauf*)** — Browser-based MIDI mappers and low-barrier ensemble apps for participatory community music.
 - **Civic & Neurodivergent Utilities (*Noema* / *LosWert* / *Grant-Radar*)** — Offline-first knowledge hubs, shame-free executive-function aids, and non-bureaucratic funding tools.
 
