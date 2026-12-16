@@ -4,7 +4,7 @@
  🌱👯🌱👯🌱👯😄👯🌱👯🌱👯🌱
 📍 Bielefeld, Germany · 🌐 [lisara-etik.github.io](https://lisara-etik.github.io) · ✉️ lisara@etik.com
 
-I build bridges between non-technical communities, cultural spaces, and practical, privacy-respecting technology. With nearly 20 years of background in music education, audio engineering, and grassroots cultural organizing , I design low-threshold, offline-first tools for everyone, focussing on neurodivergent, low-income, and marginalized peers.
+I build bridges between non-technical communities, cultural spaces, and practical, privacy-respecting technology. With nearly 20 years of background in music education, audio engineering, and grassroots cultural organizing , I design low-threshold, offline-first tools for everyone, focussing on neurodivergent, low-income, and marginalized peers. Passionated on prompting and vibe-coding better world tools for everyone.
 
 ### 🔧 Focus Areas
 
