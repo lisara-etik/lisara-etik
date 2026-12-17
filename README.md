@@ -1,3 +1,5 @@
+![Open Community AI – Lisa Wilhelm](./banner.jpeg)
+
 ## Hi there 👋
 # it´s me, (`lisara-etik`) 
 **Creative Technologist | Cultural Educator | Local-First AI & Audio Specialist**  
